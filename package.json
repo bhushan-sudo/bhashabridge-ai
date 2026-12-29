@@ -1,0 +1,24 @@
+{
+  "name": "bhashabridge-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BhashaBridge AI - AI-powered multilingual Indian language translation platform",
+  "workspaces": [
+    "client",
+    "backend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:client": "npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "start": "npm run start --workspace backend",
+    "test": "npm run test --workspace backend && npm run test --workspace client",
+    "qa:api": "node qa/qa_api.mjs",
+    "qa:ui": "node qa/qa_ui.mjs",
+    "qa:perf": "node qa/qa_perf.mjs",
+    "qa:ratelimit": "node qa/qa_ratelimit.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
